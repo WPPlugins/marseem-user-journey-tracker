@@ -1,0 +1,195 @@
+
+/* Allow normal interaction with product images. */
+.single-product-image,
+.single-product-image * {
+    pointer-events: auto;
+}
+
+/* Responsive safeguards for dashboard widgets. */
+@media screen and (max-width: 1024px) {
+    #marseem-dashboard-widgets {
+        flex-wrap: wrap !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    #marseem-dashboard-widgets > *,
+    .marseem-active-users-widget,
+    .marseem-overall-activity-widget,
+    .marseem-latest-activity-widget {
+        min-width: 0 !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+        overflow-wrap: anywhere;
+        word-break: normal;
+    }
+
+    #marseem-dashboard-widgets *,
+    .marseem-active-users-widget *,
+    .marseem-overall-activity-widget *,
+    .marseem-latest-activity-widget * {
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
+    #marseem-tracker-logs {
+        table-layout: auto;
+    }
+
+    #marseem-tracker-logs th,
+    #marseem-tracker-logs td {
+        overflow-wrap: anywhere;
+    }
+}
+
+@media screen and (max-width: 782px) {
+    #marseem-dashboard-widgets {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 14px !important;
+    }
+
+    #marseem-dashboard-widgets > *,
+    .marseem-active-users-widget,
+    .marseem-overall-activity-widget,
+    .marseem-latest-activity-widget {
+        width: 100% !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+}
+
+/* Normal light-mode dashboard controls. */
+#wpbody-content .button,
+#wpbody-content button,
+#wpbody-content input[type="button"],
+#wpbody-content input[type="submit"],
+#wpbody-content .button-secondary,
+#wpbody-content .button-link,
+#wpbody-content select,
+#wpbody-content .select2-container--default .select2-selection--single,
+#wpbody-content .select2-container--default .select2-selection--multiple,
+#wpbody-content .components-button,
+#wpbody-content .components-menu-item__button,
+#wpbody-content .dropdown-menu a,
+#wpbody-content [role="menuitem"] {
+    color: #2c3338 !important;
+    border-color: #8c8f94 !important;
+    box-shadow: none !important;
+}
+
+#wpbody-content .button:hover,
+#wpbody-content .button:focus,
+#wpbody-content .button:focus-visible,
+#wpbody-content .button:active,
+#wpbody-content .button[aria-expanded="true"],
+#wpbody-content .button[aria-pressed="true"],
+#wpbody-content button:hover,
+#wpbody-content button:focus,
+#wpbody-content button:focus-visible,
+#wpbody-content button:active,
+#wpbody-content button[aria-expanded="true"],
+#wpbody-content button[aria-pressed="true"],
+#wpbody-content input[type="button"]:hover,
+#wpbody-content input[type="button"]:focus,
+#wpbody-content input[type="submit"]:hover,
+#wpbody-content input[type="submit"]:focus,
+#wpbody-content .button-secondary:hover,
+#wpbody-content .button-secondary:focus,
+#wpbody-content .button-secondary:active,
+#wpbody-content .button-link:hover,
+#wpbody-content .button-link:focus,
+#wpbody-content select:hover,
+#wpbody-content select:focus,
+#wpbody-content .select2-container--open .select2-selection,
+#wpbody-content .components-button:hover,
+#wpbody-content .components-button:focus,
+#wpbody-content .components-button:active,
+#wpbody-content .components-menu-item__button:hover,
+#wpbody-content .components-menu-item__button:focus,
+#wpbody-content .dropdown-menu a:hover,
+#wpbody-content .dropdown-menu a:focus,
+#wpbody-content [role="menuitem"]:hover,
+#wpbody-content [role="menuitem"]:focus {
+    color: #3858e9 !important;
+    border-color: #3858e9 !important;
+    box-shadow: none !important;
+}
+
+#wpbody-content .select2-results__option--highlighted[aria-selected],
+#wpbody-content .select2-results__option[aria-selected="true"],
+#wpbody-content select option:checked {
+    background-color: #3858e9 !important;
+    color: #fff !important;
+}
+
+/* Light-mode menu and icon trigger buttons. */
+#wpbody-content .components-dropdown-menu__toggle:hover,
+#wpbody-content .components-dropdown-menu__toggle:focus,
+#wpbody-content .components-dropdown-menu__toggle:focus-visible,
+#wpbody-content .components-dropdown-menu__toggle:active,
+#wpbody-content .components-dropdown-menu__toggle[aria-expanded="true"],
+#wpbody-content .components-button.has-icon:not(.is-primary):hover,
+#wpbody-content .components-button.has-icon:not(.is-primary):focus,
+#wpbody-content .components-button.has-icon:not(.is-primary):focus-visible,
+#wpbody-content .components-button.has-icon:not(.is-primary):active,
+#wpbody-content button[aria-haspopup]:not(.button-primary):hover,
+#wpbody-content button[aria-haspopup]:not(.button-primary):focus,
+#wpbody-content button[aria-haspopup]:not(.button-primary):focus-visible,
+#wpbody-content button[aria-haspopup]:not(.button-primary):active,
+#wpbody-content button[aria-haspopup]:not(.button-primary)[aria-expanded="true"],
+#wpbody-content button[aria-expanded="true"]:not(.button-primary) {
+    color: #3858e9 !important;
+    border-color: #3858e9 !important;
+    background: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+}
+
+#wpbody-content .components-dropdown-menu__toggle:hover svg,
+#wpbody-content .components-dropdown-menu__toggle:focus svg,
+#wpbody-content .components-button.has-icon:not(.is-primary):hover svg,
+#wpbody-content .components-button.has-icon:not(.is-primary):focus svg,
+#wpbody-content button[aria-haspopup]:not(.button-primary):hover svg,
+#wpbody-content button[aria-haspopup]:not(.button-primary):focus svg {
+    color: #3858e9 !important;
+    fill: currentColor !important;
+}
+
+/* Save Columns button. */
+#wpbody-content #marseem-save-columns {
+    color: #2c3338 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border: 1px solid #8c8f94 !important;
+    border-color: #8c8f94 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    outline: none !important;
+}
+
+#wpbody-content #marseem-save-columns:hover,
+#wpbody-content #marseem-save-columns:focus,
+#wpbody-content #marseem-save-columns:focus-visible,
+#wpbody-content #marseem-save-columns:active {
+    color: #3858e9 !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    border-color: #3858e9 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    outline: none !important;
+}
+
+/* Toolbar button spacing. */
+body.wp-admin .tablenav.top .actions .marseem-tracker-toolbar-button,
+body.wp-admin .tablenav.top .actions button[name="marseem_clear_logs"] {
+    box-sizing: border-box !important;
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+    margin-left: 5px !important;
+    margin-right: 0 !important;
+}
